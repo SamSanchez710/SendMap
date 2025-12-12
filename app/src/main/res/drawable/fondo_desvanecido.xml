@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap
+            android:src="@drawable/fondosend"
+            android:gravity="center" />
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#AAFFFFFF"/>  <!-- Blanco con 66% de opacidad -->
+        </shape>
+    </item>
+</layer-list>

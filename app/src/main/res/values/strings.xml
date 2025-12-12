@@ -1,0 +1,21 @@
+<resources>
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">SendMap</string>
+
+    <!-- Textos para la pantalla Explorador -->
+    <string name="explora_naturaleza">Explora Espacios Naturales</string>
+    <string name="seleccion_senderismo">Selecciona el tipo de senderismo:</string>
+
+    <!-- Tipos de senderismo con iconos -->
+    <string name="montana">Montaña ⛰️</string>
+    <string name="descripcion_montana">Senderismo de montaña y rutas de altura.</string>
+
+    <string name="selva">Selva/Bosque 🌲</string>
+    <string name="descripcion_selva">Rutas por selvas y bosques naturales.</string>
+
+    <string name="playa">Playa/Costa 🏖️</string>
+    <string name="descripcion_playa">Exploración en playas y costas.</string>
+
+    <string name="urbano">Caminata Urbana 🚶‍♂️</string>
+    <string name="descripcion_urbano">Recorridos en ciudades con historia.</string>
+</resources>
